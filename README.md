@@ -63,45 +63,55 @@ I am a Data Science undergraduate with a background in Computing and a strong in
 
 ---
 
-## 🚀 Featured Academic Projects
 
-### 📈 Cryptocurrency Signal Intelligence System
+## 🚀 Featured Projects
 
-A machine learning-based cryptocurrency market analysis system developed as an academic Data Science project.
+### 📈 Cryptocurrency Signal Prediction System
 
-**Key features:**
+An academic data science project exploring machine learning,
+deep learning, explainable AI and cryptocurrency market analysis
+through an interactive Streamlit dashboard.
 
-- Historical and live market data integration
-- Data preprocessing and feature engineering
-- XGBoost and LightGBM classification
-- Experimental LSTM modelling
-- Hybrid prediction approach
-- Interactive Streamlit dashboard
-- Explainable AI using SHAP
-- Simulated paper-trading risk controls
+**Key Features:**
 
-**Technologies:** Python, Pandas, NumPy, XGBoost, LightGBM, LSTM, Streamlit and SHAP.
+- BUY, SELL and HOLD signal classification
+- XGBoost and LightGBM models
+- Experimental LSTM and hybrid modelling
+- SHAP-based prediction explanations
+- Interactive market visualisation
+- Risk analysis and signal history
+- Simulated trading research
 
-**Purpose:** Academic research and simulated paper trading.
+**Technologies:** Python, Pandas, NumPy, Scikit-learn,
+XGBoost, LightGBM, TensorFlow, SHAP, Streamlit, Plotly
 
-*Repository documentation is being prepared.*
+[📂 View Project Showcase](https://github.com/saw4545/Cryptocurrency-ML-Showcase)
 
-### 🏟️ SportHub – Community Sports Facilities Booking System
+*The original implementation is maintained privately.*
 
-A web-based application designed to support sports facility reservations and equipment rentals.
+---
 
-**Key features:**
+### 🏟️ SportHub — Sports Facility Booking System
 
-- Member registration and login
-- Sports facility search and booking
-- Booking cancellation
-- Equipment rental management
-- Relational database integration
-- Booking conflict validation
+A web-based sports facility management and booking system
+developed using ASP.NET MVC and SQL Server.
 
-**Technologies:** ASP.NET MVC, C#, Entity Framework, SQL Server, HTML, CSS and JavaScript.
+**Key Features:**
 
-[View SportHub Repository](https://github.com/saw4545/SportHub_CSharp)
+- User registration
+- Sports facility management
+- Online booking and cancellation
+- Equipment rental
+- Customer reviews
+- Customer inquiry management
+
+**Technologies:** C#, ASP.NET MVC, Entity Framework,
+SQL Server, HTML, CSS, JavaScript
+
+[📂 View Project Repository](https://github.com/saw4545/SportHub_CSharp)
+
+---
+
 
 ### 🌐 Mediosu – WordPress Website
 
